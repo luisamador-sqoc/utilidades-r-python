@@ -1,0 +1,13 @@
+SpeechRecognition
+gTTS
+matplotlib
+numpy
+openai-whisper
+pandas
+pydub
+pygwalker
+pypdf
+pyreadstat
+seaborn
+streamlit
+unidecode

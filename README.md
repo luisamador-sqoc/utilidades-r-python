@@ -1,0 +1,66 @@
+# Utilidades y material docente en R y Python
+
+Scripts cortos de uso general (audio, OCR, visualización, texto) y material para clases.
+
+## Contenido
+
+### `docencia/`
+
+| Archivo | Qué hace |
+|---|---|
+| [introduccion_python.py](docencia/introduccion_python.py) | Clase de introducción a Python: vectores, dataframes, pandas, NumPy y exploración de datos. |
+
+### `visualizacion/`
+
+| Archivo | Qué hace |
+|---|---|
+| [explorar_datos_explore.R](visualizacion/explorar_datos_explore.R) | Demostración del paquete explore con iris: reporte, árbol de decisión, XGBoost, bosque aleatorio y regresión logística. |
+| [mapa_calor_temperatura.R](visualizacion/mapa_calor_temperatura.R) | Mapa de calor de la temperatura por hora en el aeropuerto JFK (nycflights13). |
+| [explorador_pygwalker.py](visualizacion/explorador_pygwalker.py) | Aplicación de Streamlit para explorar una base con PyGWalker. |
+
+### `texto/`
+
+| Archivo | Qué hace |
+|---|---|
+| [palabras_asunto_ctor.R](texto/palabras_asunto_ctor.R) | Identifica qué palabras del asunto de un correo se asocian con mayor tasa de clics (CTOR). Usa datos simulados. |
+| [ocr_pdf_a_word.R](texto/ocr_pdf_a_word.R) | Extrae el texto de un PDF escaneado con OCR y lo guarda en Word. |
+
+### `audio/`
+
+| Archivo | Qué hace |
+|---|---|
+| [pdf_a_audiolibro.py](audio/pdf_a_audiolibro.py) | Extrae capítulos de un PDF, permite editarlos y los convierte en audio con gTTS. |
+| [transcribir_google.py](audio/transcribir_google.py) | Transcribe un audio largo en fragmentos de 59 segundos con Google Web Speech. |
+| [transcribir_whisper.py](audio/transcribir_whisper.py) | Transcribe un audio en la computadora con Whisper. |
+
+### `otros/`
+
+| Archivo | Qué hace |
+|---|---|
+| [menu_aleatorio.R](otros/menu_aleatorio.R) | Genera un menú al azar a partir de listas de platillos, sopas y guarniciones. |
+
+## Cómo usarlo
+
+1. Coloca los archivos de entrada en `datos/`; la lista está en [datos/README.md](datos/README.md).
+2. Ejecuta los scripts desde la carpeta principal del repositorio. Lo que generan se guarda en `resultados/`.
+3. Para R, instala los paquetes:
+
+```r
+install.packages(c("dplyr", "explore", "ggExtra", "ggplot2", "ggwordcloud", "lubridate", "nycflights13", "officer", "pdftools", "promises", "randomForest", "tesseract", "tidyr", "tidytext", "tidyverse", "tm", "viridis", "xgboost"))
+```
+
+Para Python:
+
+```
+pip install -r requirements.txt
+```
+
+`datos/` y `resultados/` están excluidos de Git: las bases no se suben.
+
+## Notas
+
+- `docencia/introduccion_python.py`: Pensado para ejecutarse por bloques en Spyder.
+- `visualizacion/explorador_pygwalker.py`: Se ejecuta con: python -m streamlit run visualizacion/explorador_pygwalker.py
+- `audio/pdf_a_audiolibro.py`: gTTS envía el texto a un servicio de Google.
+- `audio/transcribir_google.py`: El audio se envía a un servicio de Google: no usar con grabaciones confidenciales.
+- `audio/transcribir_whisper.py`: Solo incluye el primer bloque del archivo original; el resto eran pruebas repetidas o incompletas.
