@@ -84,3 +84,7 @@ pip install -r requirements.txt
 - `audio/pdf_a_audiolibro.py`: gTTS envía el texto a un servicio de Google.
 - `audio/transcribir_google.py`: El audio se envía a un servicio de Google: no usar con grabaciones confidenciales.
 - `audio/transcribir_whisper.py`: Solo incluye el primer bloque del archivo original; el resto eran pruebas repetidas o incompletas.
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, adaptar y compartir este código, siempre que conserves el aviso de autoría. Los datos de terceros siguen las condiciones de su fuente.
