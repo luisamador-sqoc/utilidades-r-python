@@ -2,6 +2,26 @@
 
 Scripts cortos de uso general (audio, OCR, visualización, texto) y material para clases.
 
+## Qué vas a encontrar
+
+Scripts cortos para tareas que aparecen seguido al trabajar con información, y el material de una clase de Python. Cada uno funciona por separado.
+
+- **Aprender Python** (`docencia/`): seis temas en español, desde vectores y dataframes hasta expresiones regulares, bases relacionales, importación de archivos y gráficas.
+- **Audio** (`audio/`): transcribir grabaciones y convertir un PDF en audiolibro.
+- **Texto** (`texto/`): extraer texto de un PDF escaneado y analizar qué palabras funcionan mejor en el asunto de un correo.
+- **Visualización** (`visualizacion/`): exploración automática de datos y mapas de calor.
+- **Otros** (`otros/`): un generador de menús al azar, útil para practicar R con algo cotidiano.
+
+## Para quién es
+
+Para quien empieza en R o Python, para docentes que buscan ejemplos en español y para quien necesita resolver una de estas tareas sin partir de cero.
+
+## Por dónde empezar
+
+1. [introduccion_python.py](docencia/introduccion_python.py): se lee y ejecuta por bloques. Incluye algunos errores a propósito para comentarlos en clase, así que no corre de principio a fin.
+2. [explorar_datos_explore.R](visualizacion/explorar_datos_explore.R): un análisis exploratorio en pocas líneas, con datos incluidos en R.
+3. [transcribir_whisper.py](audio/transcribir_whisper.py): transcribe un audio sin enviarlo a internet, una vez descargado el modelo.
+
 ## Contenido
 
 ### `docencia/`
